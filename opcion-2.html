@@ -1,0 +1,423 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cargo Pacific Group — Carta de embarque de tu próxima carga</title>
+<meta name="description" content="Freight forwarder chileno. Aéreo, marítimo, terrestre, almacenaje y Time Critical 24/7, documentado como corresponde: miembros IATA y WCA, seguro 100% origen-destino.">
+<meta property="og:title" content="Cargo Pacific Group — Carta de Embarque">
+<meta property="og:description" content="Tu carga en manos de expertos. Cada embarque, documentado y garantizado.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,300..700&family=Archivo:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --papel:#F7F4EF; --papel2:#EFEAE2; --tinta:#17272A; --tinta2:#4A5A5E;
+  --sello:#FF5D00; --linea:#17272A; --gris:#D8D4CC;
+  --fd:'Fraunces',serif; --fs:'Archivo',sans-serif; --fm:'Space Mono',monospace;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:var(--fs);background:var(--papel);color:var(--tinta);overflow-x:hidden}
+img{max-width:100%;display:block}
+a{text-decoration:none;color:inherit}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+::selection{background:var(--sello);color:#fff}
+.rv{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s ease}
+.rv.on{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}*{animation:none !important}}
+/* etiqueta de campo estilo formulario BL */
+.fld{font-family:var(--fm);font-size:.6rem;letter-spacing:2.4px;text-transform:uppercase;color:var(--tinta2);display:block;margin-bottom:8px}
+.fld b{color:var(--sello)}
+/* línea perforada */
+.perf{border:0;border-top:2px dashed var(--gris);margin:0}
+/* ── NAV ── */
+nav{position:fixed;top:0;left:0;right:0;z-index:60;background:rgba(247,244,239,.94);backdrop-filter:blur(8px);border-bottom:2px solid var(--tinta)}
+.nav-in{display:flex;align-items:center;justify-content:space-between;height:64px;max-width:1120px;margin:0 auto;padding:0 20px}
+.nav-in img{height:28px;width:auto}
+.nav-doc{font-family:var(--fm);font-size:.62rem;letter-spacing:2px;color:var(--tinta2);display:none}
+@media(min-width:880px){.nav-doc{display:block}}
+.nav-r{display:flex;gap:10px;align-items:center}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;font-family:var(--fs);font-weight:700;font-size:.85rem;padding:11px 20px;transition:transform .25s,box-shadow .25s,background .25s,color .25s;min-height:44px;border:2px solid var(--tinta)}
+.btn-ink{background:var(--tinta);color:var(--papel)}
+.btn-ink:hover{background:var(--sello);border-color:var(--sello);transform:translateY(-2px);box-shadow:4px 4px 0 var(--tinta)}
+.btn-line{color:var(--tinta);background:transparent}
+.btn-line:hover{background:var(--tinta);color:var(--papel)}
+@media(max-width:640px){.nav-r .btn-line{display:none}}
+/* ── HERO ── */
+.hero{padding:120px 0 0;position:relative}
+.hero-doc{border:2px solid var(--tinta);position:relative;background:var(--papel)}
+/* marcas de corte en las esquinas */
+.hero-doc::before,.hero-doc::after{content:'';position:absolute;width:14px;height:14px;border:2px solid var(--sello)}
+.hero-doc::before{top:-8px;left:-8px;border-right:0;border-bottom:0}
+.hero-doc::after{bottom:-8px;right:-8px;border-left:0;border-top:0}
+.doc-head{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:14px 22px;border-bottom:2px solid var(--tinta);flex-wrap:wrap}
+.doc-head .t{font-family:var(--fm);font-size:.64rem;letter-spacing:2.6px;text-transform:uppercase}
+.doc-head .n{font-family:var(--fm);font-size:.64rem;letter-spacing:2px;color:var(--sello);font-weight:700}
+.doc-body{display:grid;grid-template-columns:1.15fr .85fr}
+.doc-l{padding:44px 38px 40px;border-right:2px solid var(--tinta)}
+h1{font-family:var(--fd);font-weight:400;font-size:clamp(2.5rem,6.6vw,4.4rem);line-height:1.02;letter-spacing:-.015em}
+h1 em{font-style:italic;color:var(--sello)}
+.hero-p{margin:22px 0 28px;font-size:clamp(.95rem,2.2vw,1.06rem);line-height:1.7;color:var(--tinta2);max-width:46ch}
+.hero-ctas{display:flex;gap:12px;flex-wrap:wrap}
+.doc-r{position:relative;min-height:380px;display:flex;flex-direction:column}
+.doc-r .foto{flex:1;position:relative;overflow:hidden;border-bottom:2px solid var(--tinta)}
+.doc-r .foto img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:grayscale(100%) contrast(1.05)}
+.doc-r .foto::after{content:'ADJUNTO FOTOGRÁFICO · PUERTO DE ORIGEN';position:absolute;left:12px;bottom:10px;font-family:var(--fm);font-size:.56rem;letter-spacing:1.8px;color:#fff;background:rgba(23,39,42,.85);padding:5px 9px}
+.doc-meta{padding:18px 22px;display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.doc-meta .v{font-family:var(--fm);font-size:.8rem;font-weight:700}
+@media(max-width:900px){.doc-body{grid-template-columns:1fr}.doc-l{border-right:0;border-bottom:2px solid var(--tinta);padding:34px 24px}}
+/* sello circular */
+.stamp{position:absolute;width:120px;height:120px;border:2.5px solid var(--sello);border-radius:50%;display:flex;align-items:center;justify-content:center;text-align:center;font-family:var(--fm);font-size:.5rem;letter-spacing:1.8px;text-transform:uppercase;color:var(--sello);rotate:-12deg;padding:14px;line-height:1.5;opacity:.92;background:rgba(247,244,239,.6)}
+.stamp::before{content:'';position:absolute;inset:6px;border:1px solid var(--sello);border-radius:50%}
+.stamp-hero{top:-26px;right:26px;z-index:3;animation:stampIn .6s cubic-bezier(.2,1.6,.4,1) .8s both}
+@keyframes stampIn{from{scale:2.2;opacity:0;rotate:6deg}to{scale:1;opacity:.92;rotate:-12deg}}
+/* ── BANDA VERIFICADA ── */
+.veri{border-bottom:2px solid var(--tinta);background:var(--tinta);color:var(--papel);overflow:hidden;padding:11px 0}
+.veri-t{display:flex;gap:52px;width:max-content;animation:mq 32s linear infinite;font-family:var(--fm);font-size:.66rem;letter-spacing:2.4px;text-transform:uppercase}
+.veri-t .nj{color:var(--sello)}
+@keyframes mq{to{transform:translateX(-50%)}}
+/* ── SECCIÓN CLÁUSULA ── */
+.cl{padding:74px 0}
+.cl-head{display:flex;align-items:baseline;gap:18px;margin-bottom:36px;border-bottom:2px solid var(--tinta);padding-bottom:14px}
+.cl-head .num{font-family:var(--fm);font-size:.95rem;font-weight:700;color:var(--sello);flex-shrink:0}
+.cl-head h2{font-family:var(--fd);font-weight:400;font-size:clamp(1.7rem,4.4vw,2.6rem);letter-spacing:-.01em;line-height:1.05}
+.cl-head h2 em{font-style:italic;color:var(--sello)}
+.cl-head .side{margin-left:auto;font-family:var(--fm);font-size:.58rem;letter-spacing:2px;color:var(--tinta2);display:none}
+@media(min-width:760px){.cl-head .side{display:block}}
+/* ── SERVICIOS: renglones del documento ── */
+.rows{border:2px solid var(--tinta)}
+.row{display:grid;grid-template-columns:110px 1fr auto;gap:18px;align-items:center;padding:22px 24px;border-bottom:1px solid var(--gris);transition:background .3s;position:relative}
+.row:last-child{border-bottom:0}
+.row:hover{background:#fff}
+.row .cod{font-family:var(--fm);font-size:.68rem;font-weight:700;letter-spacing:1.6px;color:var(--sello)}
+.row h3{font-family:var(--fd);font-size:1.3rem;font-weight:500;margin-bottom:4px}
+.row p{font-size:.87rem;color:var(--tinta2);line-height:1.6;max-width:60ch}
+.row .go{font-family:var(--fm);font-size:.62rem;letter-spacing:2px;text-transform:uppercase;color:var(--tinta);border:1.5px solid var(--tinta);padding:9px 14px;white-space:nowrap;transition:all .25s;min-height:40px;display:inline-flex;align-items:center}
+.row .go:hover{background:var(--sello);border-color:var(--sello);color:#fff}
+.row.urgente{background:linear-gradient(90deg,rgba(255,93,0,.06),transparent 60%)}
+.row.urgente .cod{animation:blinkS 1.2s infinite}
+@keyframes blinkS{50%{opacity:.35}}
+@media(max-width:760px){.row{grid-template-columns:1fr;gap:8px}.row .go{justify-self:start}}
+/* ── GARANTÍAS: fila de timbres ── */
+.selloz{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.selloz .g{border:2px solid var(--tinta);padding:26px 24px 24px;position:relative;background:var(--papel);transition:transform .3s,box-shadow .3s}
+.selloz .g:hover{transform:translateY(-5px);box-shadow:6px 6px 0 var(--tinta)}
+.selloz .g .st2{width:72px;height:72px;border:2px solid var(--sello);border-radius:50%;display:flex;align-items:center;justify-content:center;text-align:center;font-family:var(--fm);font-size:.44rem;letter-spacing:1.4px;text-transform:uppercase;color:var(--sello);rotate:-9deg;line-height:1.5;margin-bottom:16px;padding:8px}
+.selloz .g b{font-family:var(--fd);font-size:1.2rem;font-weight:500;display:block;margin-bottom:6px}
+.selloz .g p{font-size:.85rem;color:var(--tinta2);line-height:1.6}
+@media(max-width:820px){.selloz{grid-template-columns:1fr}}
+/* ── TIME CRITICAL: telegrama urgente ── */
+.tc{background:var(--tinta);color:var(--papel);position:relative;overflow:hidden}
+.tc .wrap{position:relative;z-index:2}
+.tc::before{content:'URGENTE · URGENT · URGENTE · URGENT · ';position:absolute;top:18px;left:0;right:0;white-space:nowrap;font-family:var(--fm);font-size:.62rem;letter-spacing:3px;color:rgba(255,93,0,.5);animation:mq 20s linear infinite;width:max-content}
+.tc-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:44px;align-items:center;padding:84px 0 74px}
+.tc h2{font-family:var(--fd);font-weight:400;font-size:clamp(2rem,5.2vw,3.2rem);line-height:1.04}
+.tc h2 em{font-style:italic;color:var(--sello)}
+.tc blockquote{margin:22px 0 28px;padding:18px 20px;border:1.5px dashed rgba(247,244,239,.35);font-family:var(--fm);font-size:.85rem;line-height:1.75;color:rgba(247,244,239,.85)}
+.tc blockquote b{color:var(--sello)}
+.tc .btn-ink{background:var(--sello);border-color:var(--sello)}
+.tc .btn-ink:hover{box-shadow:4px 4px 0 rgba(247,244,239,.4)}
+.tg{display:grid;gap:1px;background:rgba(247,244,239,.2);border:1.5px solid rgba(247,244,239,.25)}
+.tg .l{display:grid;grid-template-columns:86px 1fr;background:var(--tinta)}
+.tg .l .k{font-family:var(--fm);font-size:.6rem;letter-spacing:1.6px;color:var(--sello);padding:14px 12px;border-right:1px solid rgba(247,244,239,.2);display:flex;align-items:center}
+.tg .l .v{padding:13px 16px}
+.tg .l .v b{display:block;font-size:.94rem;font-weight:700}
+.tg .l .v span{font-size:.78rem;color:rgba(247,244,239,.6);line-height:1.5}
+@media(max-width:900px){.tc-grid{grid-template-columns:1fr}}
+/* ── PROCESO: casillas del formulario ── */
+.boxes{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;counter-reset:bx}
+.bx{border:2px solid var(--tinta);padding:22px 20px;position:relative;background:var(--papel);transition:transform .3s,box-shadow .3s}
+.bx:hover{transform:translateY(-4px);box-shadow:5px 5px 0 var(--tinta)}
+.bx::before{counter-increment:bx;content:"CASILLA 0" counter(bx);font-family:var(--fm);font-size:.56rem;letter-spacing:2px;color:var(--sello)}
+.bx h3{font-family:var(--fd);font-size:1.15rem;font-weight:500;margin:10px 0 7px}
+.bx p{font-size:.84rem;color:var(--tinta2);line-height:1.6}
+.bx .chk{position:absolute;top:16px;right:16px;width:20px;height:20px;border:2px solid var(--tinta);display:flex;align-items:center;justify-content:center;font-weight:800;font-size:.8rem;color:var(--sello)}
+@media(max-width:880px){.boxes{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.boxes{grid-template-columns:1fr}}
+/* ── COTIZACIÓN: el documento se completa ── */
+.cot{border:2px solid var(--tinta);display:grid;grid-template-columns:.9fr 1.1fr;background:#fff}
+.cot-l{padding:36px 32px;border-right:2px solid var(--tinta);background:var(--papel)}
+.cot-l h2{font-family:var(--fd);font-weight:400;font-size:clamp(1.8rem,4.2vw,2.5rem);line-height:1.06;margin:8px 0 14px}
+.cot-l h2 em{font-style:italic;color:var(--sello)}
+.cot-l>p{color:var(--tinta2);line-height:1.65;font-size:.93rem;margin-bottom:22px}
+.dato{display:flex;gap:12px;align-items:center;padding:12px 0;border-bottom:1px dashed var(--gris);font-family:var(--fm);font-size:.78rem}
+.dato:last-child{border-bottom:0}
+.dato svg{width:16px;height:16px;stroke:var(--sello);flex-shrink:0}
+.cot-r{padding:36px 32px}
+.f-g{display:grid;gap:16px}
+.f-g input,.f-g select,.f-g textarea{width:100%;background:transparent;border:0;border-bottom:2px solid var(--tinta);color:var(--tinta);padding:9px 2px;font-family:var(--fm);font-size:.88rem;min-height:44px;border-radius:0}
+.f-g textarea{min-height:70px;resize:vertical}
+.f-g input:focus,.f-g select:focus,.f-g textarea:focus{outline:none;border-bottom-color:var(--sello)}
+.f-2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+@media(max-width:560px){.f-2{grid-template-columns:1fr}}
+@media(max-width:900px){.cot{grid-template-columns:1fr}.cot-l{border-right:0;border-bottom:2px solid var(--tinta)}}
+/* ── FOOTER: pie del documento + código de barras ── */
+footer{padding:60px 0 92px;border-top:2px solid var(--tinta);margin-top:74px;background:var(--papel2)}
+.ft-g{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:34px}
+.ft-g img{height:28px;width:auto;margin-bottom:14px}
+.ft-g>div>p{font-size:.86rem;color:var(--tinta2);line-height:1.65;max-width:300px}
+.ft-h{font-family:var(--fm);font-size:.6rem;letter-spacing:2.4px;text-transform:uppercase;color:var(--sello);margin-bottom:14px}
+.ft-l{display:grid;gap:9px;font-size:.9rem;color:var(--tinta)}
+.ft-l a:hover{color:var(--sello)}
+.barcode{margin-top:38px;height:44px;background:repeating-linear-gradient(90deg,var(--tinta) 0 2px,transparent 2px 5px,var(--tinta) 5px 9px,transparent 9px 11px,var(--tinta) 11px 12px,transparent 12px 17px);position:relative}
+.barcode span{position:absolute;left:50%;bottom:-20px;translate:-50%;font-family:var(--fm);font-size:.6rem;letter-spacing:4px;color:var(--tinta2)}
+.ft-b{margin-top:44px;display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;font-family:var(--fm);font-size:.6rem;letter-spacing:1.8px;color:var(--tinta2);text-transform:uppercase}
+@media(max-width:820px){.ft-g{grid-template-columns:1fr}}
+/* ── FLOTANTES ── */
+.wa{position:fixed;right:18px;bottom:18px;z-index:70;width:56px;height:56px;border-radius:50%;background:#25D366;display:flex;align-items:center;justify-content:center;box-shadow:0 10px 28px rgba(37,211,102,.45);transition:transform .3s}
+.wa:hover{transform:scale(1.1)}
+.wa svg{width:29px;height:29px;fill:#fff}
+.wa::before{content:'';position:absolute;inset:-6px;border-radius:50%;border:2px solid rgba(37,211,102,.5);animation:wap 2s ease-out infinite}
+@keyframes wap{0%{transform:scale(.85);opacity:1}100%{transform:scale(1.25);opacity:0}}
+.sticky-cta{position:fixed;left:0;right:0;bottom:0;z-index:65;background:var(--tinta);padding:10px 16px calc(10px + env(safe-area-inset-bottom,0px));display:none;transform:translateY(110%);transition:transform .4s}
+.sticky-cta.on{transform:none}
+.sticky-cta a{display:flex;align-items:center;justify-content:center;gap:8px;font-weight:700;font-size:.95rem;color:var(--papel);min-height:44px}
+.sticky-cta a b{color:var(--sello)}
+@media(max-width:768px){.sticky-cta{display:block}.wa{bottom:76px}}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="nav-in">
+    <a href="#top" aria-label="Cargo Pacific Group"><img src="img/logo-positivo.png" alt="Cargo Pacific Group"></a>
+    <span class="nav-doc">BILL OF LADING · Nº CPG-2026-0815</span>
+    <div class="nav-r">
+      <a class="btn btn-line" href="https://my.cargo-pacific.com/login" target="_blank" rel="noopener">Mi portal</a>
+      <a class="btn btn-ink" href="#cotiza">Cotizar carga</a>
+    </div>
+  </div>
+</nav>
+
+<!-- HERO: EL DOCUMENTO -->
+<header class="hero" id="top">
+  <div class="wrap" style="position:relative">
+    <div class="stamp stamp-hero">Cargo Pacific · Verificado · IATA + WCA ·</div>
+    <div class="hero-doc">
+      <div class="doc-head">
+        <span class="t">CARTA DE EMBARQUE — ORIGINAL</span>
+        <span class="n">Nº CPG-2026-0815</span>
+      </div>
+      <div class="doc-body">
+        <div class="doc-l">
+          <span class="fld"><b>01</b> · DECLARACIÓN DEL EXPEDIDOR</span>
+          <h1>Tu carga en manos de <em>expertos.</em></h1>
+          <p class="hero-p">Cada embarque que gestionamos queda documentado, asegurado y trazado como este papel: sin letra chica, sin tramos descubiertos, con un responsable que firma — nosotros.</p>
+          <div class="hero-ctas">
+            <a class="btn btn-ink" href="#cotiza">Completar cotización</a>
+            <a class="btn btn-line" href="#servicios">Leer las cláusulas</a>
+          </div>
+        </div>
+        <div class="doc-r">
+          <div class="foto"><img src="img/hero-2.jpg" alt="Puerto de origen — grúas y contenedores" onerror="this.style.display='none'"></div>
+          <div class="doc-meta">
+            <div><span class="fld"><b>02</b> · TRANSPORTISTA</span><div class="v">CARGO PACIFIC GROUP</div></div>
+            <div><span class="fld"><b>03</b> · COBERTURA</span><div class="v">CHILE ↔ MUNDO · 24/7</div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<!-- BANDA -->
+<div class="veri" aria-hidden="true" style="margin-top:44px">
+  <div class="veri-t" id="veriT"></div>
+</div>
+
+<!-- 04 · SERVICIOS -->
+<section class="cl" id="servicios">
+  <div class="wrap">
+    <div class="cl-head rv">
+      <span class="num">04</span>
+      <h2>Descripción de los <em>servicios</em></h2>
+      <span class="side">SUJETO A CONDICIONES DEL REVERSO</span>
+    </div>
+    <div class="rows rv">
+      <div class="row">
+        <span class="cod">AIR-001</span>
+        <div><h3>Transporte aéreo</h3><p>Acceso a todas las aerolíneas del mundo. Coordinación completa origen → entrega final, con foco en rapidez, seguridad y control total.</p></div>
+        <a class="go" href="#cotiza">Cotizar</a>
+      </div>
+      <div class="row">
+        <span class="cod">SEA-002</span>
+        <div><h3>Transporte marítimo</h3><p>FCL, LCL con consolidaciones exclusivas, y Break Bulk / RoRo para carga sobredimensionada, maquinaria pesada y proyectos industriales.</p></div>
+        <a class="go" href="#cotiza">Cotizar</a>
+      </div>
+      <div class="row">
+        <span class="cod">LND-003</span>
+        <div><h3>Transporte terrestre</h3><p>Cobertura nacional e internacional con puntualidad y trazabilidad, integrada a la cadena completa de tu operación.</p></div>
+        <a class="go" href="#cotiza">Cotizar</a>
+      </div>
+      <div class="row">
+        <span class="cod">WHS-004</span>
+        <div><h3>Almacenaje y distribución</h3><p>Almacenamiento seguro y escalable, gestión de inventarios, preparación de pedidos y distribución final.</p></div>
+        <a class="go" href="#cotiza">Cotizar</a>
+      </div>
+      <div class="row urgente">
+        <span class="cod">AOG-005</span>
+        <div><h3>Time Critical / AOG — 24/7</h3><p>Logística de máxima urgencia: desde un tornillo esencial hasta un motor de avión completo, con seguimiento en tiempo real.</p></div>
+        <a class="go" href="#timecritical">Protocolo</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<hr class="perf wrap">
+
+<!-- 05 · GARANTÍAS -->
+<section class="cl">
+  <div class="wrap">
+    <div class="cl-head rv">
+      <span class="num">05</span>
+      <h2>Garantías <em>del porteador</em></h2>
+      <span class="side">VÁLIDO EN TODO EL TRAYECTO</span>
+    </div>
+    <div class="selloz">
+      <div class="g rv"><span class="st2">IATA · MEMBER · CERTIFIED ·</span><b>Miembros IATA + WCA</b><p>Acreditación internacional de carga aérea y la red de agentes más grande del mundo. Tu embarque tiene socio en cada puerto.</p></div>
+      <div class="g rv"><span class="st2">SEGURO · 100% · O/D ·</span><b>Seguro 100% origen-destino</b><p>Cobertura internacional completa desde que tu carga sale hasta que llega. Sin tramos descubiertos, sin letra chica.</p></div>
+      <div class="g rv"><span class="st2">LIVE · TRACKING · 24/7 ·</span><b>Trazabilidad en tiempo real</b><p>Portal de clientes con el estado de cada guía y un equipo en Santiago que responde en todo momento.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- 06 · TIME CRITICAL -->
+<section class="tc" id="timecritical">
+  <div class="wrap tc-grid">
+    <div class="rv">
+      <span class="fld" style="color:var(--sello)"><b>06</b> · CLÁUSULA DE URGENCIA</span>
+      <h2>Tu urgencia es <em>nuestra prioridad.</em></h2>
+      <blockquote>TELEGRAMA OPERATIVO — "DESDE <b>UN TORNILLO ESENCIAL</b> HASTA <b>UN MOTOR DE AVIÓN COMPLETO</b>. STOP. EQUIPO 24/7 ACTIVADO. STOP. SEGUIMIENTO EN TIEMPO REAL. STOP."</blockquote>
+      <a class="btn btn-ink" href="https://wa.me/56934228427?text=URGENCIA%20Time%20Critical%20%2F%20AOG%20—%20necesito%20activar%20un%20embarque%20AHORA" target="_blank" rel="noopener">Activar urgencia ahora</a>
+    </div>
+    <div class="tg rv">
+      <div class="l"><span class="k">T+0h</span><div class="v"><b>Activación inmediata</b><span>Se define pieza, origen y la ruta más rápida disponible, en el acto.</span></div></div>
+      <div class="l"><span class="k">T+2h</span><div class="v"><b>Reserva y retiro</b><span>Booking con la primera aerolínea disponible; courier en camino al proveedor.</span></div></div>
+      <div class="l"><span class="k">VUELO</span><div class="v"><b>Seguimiento continuo</b><span>Cada escala y cada handover, reportados minuto a minuto.</span></div></div>
+      <div class="l"><span class="k">ETA</span><div class="v"><b>Entrega en mano</b><span>Aduana anticipada y entrega directa en faena, planta o hangar.</span></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- 07 · PROCESO -->
+<section class="cl">
+  <div class="wrap">
+    <div class="cl-head rv">
+      <span class="num">07</span>
+      <h2>Instrucciones de <em>manejo</em></h2>
+      <span class="side">COMPLETAR EN ORDEN</span>
+    </div>
+    <div class="boxes rv">
+      <div class="bx"><span class="chk">✓</span><h3>Cotiza</h3><p>Nos cuentas qué mueves, desde dónde y hacia dónde. Respondemos con ruta, modo y tarifa concretos.</p></div>
+      <div class="bx"><span class="chk">✓</span><h3>Documenta</h3><p>Reservamos con el carrier, gestionamos papeles y aduana, y aseguramos 100% origen a destino.</p></div>
+      <div class="bx"><span class="chk">✓</span><h3>Monitorea</h3><p>Sigues tu embarque en tiempo real desde Mi Portal, con nuestro equipo encima de cada hito.</p></div>
+      <div class="bx"><span class="chk">✓</span><h3>Recibe</h3><p>Entrega final donde la necesitas, con la documentación completa y cero sorpresas.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- 08 · COTIZACIÓN -->
+<section class="cl" id="cotiza" style="padding-top:20px">
+  <div class="wrap">
+    <div class="cl-head rv">
+      <span class="num">08</span>
+      <h2>Complete su <em>cotización</em></h2>
+      <span class="side">RESPUESTA DE UN ASESOR REAL</span>
+    </div>
+    <div class="cot rv">
+      <div class="cot-l">
+        <span class="fld"><b>08.A</b> · DATOS DEL PORTEADOR</span>
+        <h2>Hablemos de tu <em>próxima carga.</em></h2>
+        <p>Sin bots de formulario: completa lo esencial y la conversación sigue por WhatsApp con un asesor del equipo.</p>
+        <div>
+          <div class="dato"><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M21 10c0 7-9 12-9 12s-9-5-9-12a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>AV. PDTE. KENNEDY 5770 · VITACURA</div>
+          <a class="dato" href="https://wa.me/56934228427" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M22 16.9v3a2 2 0 01-2.2 2 19.8 19.8 0 01-8.6-3.1 19.5 19.5 0 01-6-6A19.8 19.8 0 012.1 4.2 2 2 0 014.1 2h3a2 2 0 012 1.7c.1 1 .4 2 .7 2.9a2 2 0 01-.5 2.1L8.1 10a16 16 0 006 6l1.3-1.2a2 2 0 012.1-.5c.9.3 1.9.6 2.9.7a2 2 0 011.6 2z"/></svg>(569) 3422 8427 · WHATSAPP</a>
+          <a class="dato" href="mailto:contacto@cargo-pacific.com"><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M22 7l-10 6L2 7"/></svg>CONTACTO@CARGO-PACIFIC.COM</a>
+          <a class="dato" href="https://my.cargo-pacific.com/login" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg>MI PORTAL · TRACKING</a>
+        </div>
+      </div>
+      <form class="cot-r" id="cotForm">
+        <div class="f-g">
+          <div class="f-2">
+            <div><span class="fld"><b>08.B</b> · NOMBRE</span><input id="c-n" type="text" required maxlength="60"></div>
+            <div><span class="fld"><b>08.C</b> · EMPRESA</span><input id="c-e" type="text" maxlength="60"></div>
+          </div>
+          <div class="f-2">
+            <div><span class="fld"><b>08.D</b> · ORIGEN</span><input id="c-or" type="text" placeholder="Ciudad / país" required maxlength="60"></div>
+            <div><span class="fld"><b>08.E</b> · DESTINO</span><input id="c-de" type="text" placeholder="Ciudad / país" required maxlength="60"></div>
+          </div>
+          <div><span class="fld"><b>08.F</b> · MODO</span>
+            <select id="c-mo"><option>Aéreo</option><option>Marítimo FCL</option><option>Marítimo LCL</option><option>Break Bulk / RoRo</option><option>Terrestre</option><option>Almacenaje y distribución</option><option>Time Critical / AOG</option></select></div>
+          <div><span class="fld"><b>08.G</b> · DESCRIPCIÓN DE LA CARGA</span><textarea id="c-de2" placeholder="Qué es, peso aprox., volumen, cuándo" maxlength="400"></textarea></div>
+          <button class="btn btn-ink" type="submit" style="width:100%">Firmar y enviar por WhatsApp</button>
+        </div>
+      </form>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="ft-g">
+      <div>
+        <img src="img/logo-positivo.png" alt="Cargo Pacific Group">
+        <p>Freight forwarder chileno. Conectamos tu empresa con el mundo: aéreo, marítimo, terrestre, almacenaje y urgencias 24/7 — todo documentado y garantizado.</p>
+      </div>
+      <div>
+        <div class="ft-h">// Servicios</div>
+        <div class="ft-l">
+          <a href="#servicios">Transporte aéreo</a>
+          <a href="#servicios">Transporte marítimo</a>
+          <a href="#servicios">Transporte terrestre</a>
+          <a href="#servicios">Almacenaje y distribución</a>
+          <a href="#timecritical">Time Critical / AOG</a>
+        </div>
+      </div>
+      <div>
+        <div class="ft-h">// Contacto</div>
+        <div class="ft-l">
+          <a href="https://wa.me/56934228427" target="_blank" rel="noopener">(569) 3422 8427</a>
+          <a href="mailto:contacto@cargo-pacific.com">contacto@cargo-pacific.com</a>
+          <span style="color:var(--tinta2)">Av. Pdte. Kennedy 5770, Vitacura</span>
+          <a href="https://www.linkedin.com/company/cargo-pacific-group" target="_blank" rel="noopener">LinkedIn</a>
+          <a href="https://www.instagram.com/cargo_pacific/" target="_blank" rel="noopener">Instagram</a>
+          <a href="https://my.cargo-pacific.com/login" target="_blank" rel="noopener">Mi portal</a>
+        </div>
+      </div>
+    </div>
+    <div class="barcode" aria-hidden="true"><span>CPG·2026·IATA·WCA·SCL</span></div>
+    <div class="ft-b">
+      <span>© 2026 Cargo Pacific Group — Original para el cliente</span>
+      <span>Miembros de IATA y WCA World</span>
+    </div>
+  </div>
+</footer>
+
+<a class="wa" href="https://wa.me/56934228427?text=Hola%2C%20quiero%20m%C3%A1s%20informaci%C3%B3n" target="_blank" rel="noopener" aria-label="WhatsApp">
+  <svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 00-8.6 15.1L2 22l5-1.3A10 10 0 1012 2zm5.4 14.2c-.2.7-1.3 1.3-1.9 1.4-.5.1-1.1.1-1.8-.1-.4-.1-1-.3-1.7-.6-2.9-1.3-4.8-4.2-5-4.4-.1-.2-1.2-1.6-1.2-3s.7-2.1 1-2.4c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.4l.9 2.1c.1.2.1.4 0 .6l-.4.6-.5.5c-.2.2-.3.3-.1.6.2.3.8 1.4 1.8 2.2 1.2 1.1 2.3 1.4 2.6 1.6.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2 .9c.3.2.5.3.6.4 0 .2 0 .7-.2 1.3z"/></svg>
+</a>
+<div class="sticky-cta" id="stickyCta"><a href="#cotiza">Completar cotización <b>Nº CPG-2026</b> →</a></div>
+
+<script>
+(function(){
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('on');io.unobserve(e.target)}})},{threshold:.12});
+  document.querySelectorAll('.rv').forEach(function(el){io.observe(el)});
+  var hero=document.querySelector('.hero'),sc=document.getElementById('stickyCta');
+  new IntersectionObserver(function(es){es.forEach(function(e){sc.classList.toggle('on',!e.isIntersecting)})},{threshold:0}).observe(hero);
+  // banda superior: carriers + garantías (x2 loop)
+  var items=['LUFTHANSA','QATAR AIRWAYS','TURKISH AIRLINES','BRITISH AIRWAYS','FEDEX','MSC','MAERSK','HAPAG-LLOYD','ONE','<span class="nj">IATA MEMBER</span>','<span class="nj">WCA WORLD</span>','<span class="nj">SEGURO 100% O/D</span>'];
+  var t=document.getElementById('veriT');
+  if(t){t.innerHTML=(items.join(' &nbsp;·&nbsp; ')+' &nbsp;·&nbsp; ').repeat(2)}
+  // form → WhatsApp
+  document.getElementById('cotForm').addEventListener('submit',function(ev){
+    ev.preventDefault();
+    var v=function(id){return (document.getElementById(id).value||'').trim()};
+    if(!v('c-n')||!v('c-or')||!v('c-de'))return;
+    var t='Hola, soy '+v('c-n')+(v('c-e')?(' de '+v('c-e')):'')+'. Quiero cotizar: '+v('c-mo')+' de '+v('c-or')+' a '+v('c-de')+'.'+(v('c-de2')?(' Detalle: '+v('c-de2')):'');
+    window.open('https://wa.me/56934228427?text='+encodeURIComponent(t),'_blank','noopener');
+  });
+})();
+</script>
+</body>
+</html>

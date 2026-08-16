@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cargo Pacific Group — 3 propuestas de rediseño web</title>
+<meta name="description" content="Tres direcciones award-winning para la nueva web de Cargo Pacific Group.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;900&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--nj:#FF5D00;--pet:#17272A;--pet2:#0B1418;--arena:#F4EDE6}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Inter',sans-serif;background:var(--pet2);color:#fff;min-height:100vh;overflow-x:hidden}
+a{text-decoration:none;color:inherit}
+.top{text-align:center;padding:64px 20px 30px}
+.top img{height:38px;width:auto;margin:0 auto 22px}
+.top .k{font-family:'Archivo';font-weight:700;font-size:.7rem;letter-spacing:3px;text-transform:uppercase;color:var(--nj)}
+.top h1{font-family:'Archivo';font-weight:900;font-size:clamp(1.9rem,5.4vw,3.2rem);text-transform:uppercase;letter-spacing:-.01em;margin:12px 0 10px;line-height:1.03}
+.top p{color:rgba(255,255,255,.6);max-width:520px;margin:0 auto;line-height:1.6;font-size:.95rem}
+.grid{max-width:1180px;margin:26px auto 70px;padding:0 20px;display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+@media(max-width:900px){.grid{grid-template-columns:1fr}}
+.card{background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.1);border-radius:22px;overflow:hidden;transition:transform .35s,border-color .35s,box-shadow .35s;display:flex;flex-direction:column}
+.card:hover{transform:translateY(-8px);border-color:var(--nj);box-shadow:0 24px 60px rgba(255,93,0,.2)}
+.mock{height:190px;position:relative;overflow:hidden}
+.mock-1{background:linear-gradient(160deg,#0B1418,#17272A)}
+.mock-1::after{content:'SCL → PVG · IN TRANSIT';position:absolute;left:18px;top:60%;font-family:monospace;font-size:.72rem;letter-spacing:1px;color:var(--nj);text-shadow:0 0 14px rgba(255,93,0,.7)}
+.mock-1::before{content:'';position:absolute;inset:0;background:radial-gradient(300px 120px at 70% 20%,rgba(255,93,0,.25),transparent 70%)}
+.mock-2{background:#F7F4EF}
+.mock-2::after{content:'BILL OF LADING · Nº 0847-CPG';position:absolute;left:18px;top:24px;font-family:monospace;font-size:.7rem;letter-spacing:1.5px;color:#17272A;border:1.5px solid #17272A;padding:6px 10px}
+.mock-2::before{content:'';position:absolute;right:-20px;bottom:-20px;width:110px;height:110px;border-radius:50%;border:2px solid var(--nj);opacity:.8;rotate:-12deg}
+.mock-3{background:var(--nj)}
+.mock-3::after{content:'TU CARGA EN MANOS DE EXPERTOS';position:absolute;left:18px;bottom:20px;right:18px;font-family:'Archivo';font-weight:900;font-size:1.15rem;line-height:1.05;text-transform:uppercase;color:#fff}
+.mock-3::before{content:'';position:absolute;top:-30px;right:-30px;width:130px;height:130px;border-radius:50%;background:#17272A}
+.body{padding:22px 22px 24px;display:flex;flex-direction:column;flex:1}
+.n{font-family:'Archivo';font-weight:900;font-size:.72rem;letter-spacing:2.5px;color:var(--nj);text-transform:uppercase}
+.body h2{font-family:'Archivo';font-weight:900;font-size:1.35rem;text-transform:uppercase;margin:8px 0 8px}
+.body p{font-size:.87rem;color:rgba(255,255,255,.6);line-height:1.6;flex:1}
+.sw{display:flex;gap:7px;margin:14px 0}
+.sw i{width:22px;height:22px;border-radius:7px;border:1px solid rgba(255,255,255,.2)}
+.go{display:inline-flex;align-items:center;justify-content:center;gap:8px;font-family:'Archivo';font-weight:700;font-size:.85rem;background:var(--nj);color:#fff;border-radius:999px;padding:13px 22px;min-height:44px;transition:transform .25s,box-shadow .25s;text-transform:uppercase;letter-spacing:.5px}
+.card:hover .go{transform:translateY(-2px);box-shadow:0 10px 26px rgba(255,93,0,.4)}
+.ft{text-align:center;padding:0 20px 46px;color:rgba(255,255,255,.35);font-size:.78rem}
+</style>
+</head>
+<body>
+<div class="top">
+  <img src="img/logo-blanco.png" alt="Cargo Pacific Group">
+  <div class="k">Propuesta de rediseño · Grupo Digitals</div>
+  <h1>Tres rutas para tu nueva web</h1>
+  <p>Tres direcciones de arte radicalmente distintas, construidas sobre lo que ya funciona: tu marca, tus servicios y tu red global. Elige la que se sienta tuya.</p>
+</div>
+<div class="grid">
+  <a class="card" href="opcion-1.html">
+    <div class="mock mock-1"></div>
+    <div class="body">
+      <span class="n">Opción 01</span>
+      <h2>Pacífico Profundo</h2>
+      <p>La web como torre de control logístico: dark premium, status board de rutas en vivo, datos en tipografía mono y el naranja como láser de precisión. Seriedad técnica de aviación.</p>
+      <div class="sw"><i style="background:#0B1418"></i><i style="background:#17272A"></i><i style="background:#FF5D00"></i><i style="background:#E8ECEA"></i></div>
+      <span class="go">Ver opción 01 →</span>
+    </div>
+  </a>
+  <a class="card" href="opcion-2.html">
+    <div class="mock mock-2"></div>
+    <div class="body">
+      <span class="n">Opción 02</span>
+      <h2>Carta de Embarque</h2>
+      <p>Editorial suizo-documental inspirado en el bill of lading: retículas de formulario, campos numerados, sellos IATA/WCA y fotografía b/n de puerto con el naranja como timbre estampado.</p>
+      <div class="sw"><i style="background:#F7F4EF"></i><i style="background:#17272A"></i><i style="background:#FF5D00"></i><i style="background:#D8D4CC"></i></div>
+      <span class="go">Ver opción 02 →</span>
+    </div>
+  </a>
+  <a class="card" href="opcion-3.html">
+    <div class="mock mock-3"></div>
+    <div class="body">
+      <span class="n">Opción 03</span>
+      <h2>Ruta Naranja</h2>
+      <p>Cinético contemporáneo con energía de startup logística global: naranja estructural, cotizador rápido arriba del fold, marquesina de carriers y bloques masivos con micro-motion.</p>
+      <div class="sw"><i style="background:#FF5D00"></i><i style="background:#17272A"></i><i style="background:#FFFFFF"></i><i style="background:#F4EDE6"></i></div>
+      <span class="go">Ver opción 03 →</span>
+    </div>
+  </a>
+</div>
+<div class="ft">Cargo Pacific Group · Propuesta interna de rediseño — no indexada</div>
+</body>
+</html>
